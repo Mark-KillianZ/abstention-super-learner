@@ -1,0 +1,69 @@
+{
+  "r2_census_only_gbm": 0.5006394202858387,
+  "permutation_importance": {
+    "lag_dev_t2": 9.662,
+    "lag_dev": 3.74,
+    "dom": 1.838,
+    "dep_lag_dev": 0.569,
+    "sh_owner": 0.233,
+    "log_registered": 0.218,
+    "sh_vacant": 0.147,
+    "jobs_per_pop": 0.073,
+    "pop_growth": 0.064,
+    "log_density": 0.063,
+    "corse": 0.047,
+    "lag_bn": 0.032,
+    "sh_15_64": 0.027,
+    "sh_secondary": 0.016,
+    "registered_per_pop": 0.008
+  },
+  "abstention_by_zone": {
+    "Corsica": 37.3,
+    "Mainland excl. Corsica": 23.9,
+    "Overseas departments": 52.5
+  },
+  "abstention_by_quintile": {
+    "sh_owner": {
+      "Q1": 27.2,
+      "Q2": 21.6,
+      "Q3": 21.3,
+      "Q4": 19.8,
+      "Q5": 19.7
+    },
+    "median_income_2023": {
+      "Q1": 29.7,
+      "Q2": 24.5,
+      "Q3": 22.6,
+      "Q4": 21.4,
+      "Q5": 20.6
+    },
+    "sh_vacant": {
+      "Q1": 22.2,
+      "Q2": 23.3,
+      "Q3": 24.5,
+      "Q4": 26.3,
+      "Q5": 29.0
+    },
+    "log_density": {
+      "Q1": 22.2,
+      "Q2": 21.0,
+      "Q3": 22.1,
+      "Q4": 22.3,
+      "Q5": 26.3
+    },
+    "registered": {
+      "Q1": 19.9,
+      "Q2": 19.8,
+      "Q3": 20.3,
+      "Q4": 21.2,
+      "Q5": 26.3
+    }
+  },
+  "partial_associations_mainland_2022": {
+    "owners_+10pts": -0.91,
+    "income_+1000eur": -0.28,
+    "vacant_+1pt": 0.18,
+    "density_x10": 1.88,
+    "corsica": 16.76
+  }
+}

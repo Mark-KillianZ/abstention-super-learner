@@ -1,0 +1,28 @@
+{
+  "test_year": 2022,
+  "n_communes": 23965,
+  "share_of_registered": 0.9732189904397539,
+  "r2": {
+    "Persistence (previous deviation)": 0.6228394512904611,
+    "National average (zero deviation)": -0.4556148403589937,
+    "OLS": 0.6730526755766277,
+    "Lasso": 0.6733100793720372,
+    "Elastic net": 0.6733223187085401,
+    "Random forest": 0.6699391369677022,
+    "Gradient boosting": 0.6658067628944537,
+    "Neural network (MLP)": 0.6597200011291493,
+    "Super Learner": 0.6835853848486659
+  },
+  "mae_points": 2.3780357763156372,
+  "median_abs_error_points": 1.9634662784346855,
+  "weights": {
+    "Persistence (previous deviation)": 0.09630513396715469,
+    "National average (zero deviation)": 0.0,
+    "OLS": 0.40068191797107233,
+    "Lasso": 0.0,
+    "Elastic net": 0.0,
+    "Random forest": 0.17450912301599836,
+    "Gradient boosting": 0.09333405316146774,
+    "Neural network (MLP)": 0.2351697718843069
+  }
+}
