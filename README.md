@@ -10,10 +10,13 @@ Tested on the 2022 election, never seen during training, the model explains **68
 
 ## Key findings
 
+- **Abstention has a memory.** 62% of communes stay on the same side of the national average in all five presidential elections from 2002 to 2022, against 35% if chance decided each time.
 - **A commune's past predicts its abstention better than its sociology.** Carrying over the 2017 deviation explains 62% of the differences; census data alone explain 50%; both together, 68%.
 - **The strongest single predictor is the deviation in the previous second round**, ahead of the previous first round.
 - **Average error: 2.4 percentage points** per commune (median 1.9).
 - **Orders of magnitude (2022, first round):** abstention was 24% in mainland France excluding Corsica, 37% in Corsica and 53% in the overseas departments. It was 30% in the fifth of communes with the lowest median income and 21% in the richest fifth; 27% where homeowners are fewest and 20% where they are most numerous.
+
+![Abstention has a memory](figures/abstention_memory_map_en.png)
 
 ## Why the deviation, not the national level?
 
@@ -64,7 +67,7 @@ With a single training election (2012 test), the models learn the specifics of 2
 
 ```bash
 pip install -r requirements.txt
-# download the five files listed in data/README.md into data/
+# download the six files listed in data/README.md into data/
 python code/run_all.py
 ```
 
@@ -79,12 +82,13 @@ The full run takes about 15 minutes on a laptop. Results go to `results/`, figur
 | `05_interpretation.py` | Census-only model, permutation importance, orders of magnitude |
 | `06_trend.py` | Abstention 1965–2022 |
 | `07_figures.py` | Figures in French and English |
+| `08_map.py` | Map of abstention memory, 2002–2022 |
 
 Code written with the help of an AI assistant.
 
 ## Résumé en français
 
-Ce projet prédit l'écart d'abstention de chaque commune à la moyenne nationale au premier tour de la présidentielle, à partir de son histoire électorale et de données publiques de l'Insee, avec un Super Learner (une combinaison pondérée de huit algorithmes). Testé sur 2022, il explique 68 % des écarts entre environ 24 000 communes, contre 62 % pour l'écart de 2017 reconduit tel quel et 50 % pour les seules données de l'Insee : l'histoire électorale d'une commune prédit mieux son abstention que sa sociologie. Les résultats décrivent des communes, pas des individus, et des associations, pas des causes.
+Sur les cinq présidentielles de 2002 à 2022, 62 % des communes restent du même côté de la moyenne nationale d'abstention, contre 35 % si le hasard décidait : l'abstention a une mémoire. Ce projet prédit l'écart d'abstention de chaque commune à la moyenne nationale au premier tour de la présidentielle, à partir de son histoire électorale et de données publiques de l'Insee, avec un Super Learner (une combinaison pondérée de huit algorithmes). Testé sur 2022, il explique 68 % des écarts entre environ 24 000 communes, contre 62 % pour l'écart de 2017 reconduit tel quel et 50 % pour les seules données de l'Insee : l'histoire électorale d'une commune prédit mieux son abstention que sa sociologie. Les résultats décrivent des communes, pas des individus, et des associations, pas des causes.
 
 ## Author
 
